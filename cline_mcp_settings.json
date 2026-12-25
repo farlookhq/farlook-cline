@@ -1,0 +1,9 @@
+{
+    "mcpServers": {
+        "farlook": {
+            "type": "streamableHttp",
+            "url": "https://farlook.dev/v1/mcp",
+            "autoApprove": []
+        }
+    }
+}

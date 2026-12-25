@@ -1,0 +1,1 @@
+Use Farlook to find the MDN reference for HTTP 429. Explain which optional header suggests when to retry. Cite MDN and use only the public status code in your search.
