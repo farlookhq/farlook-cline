@@ -5,9 +5,10 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 root = Path(__file__).parent
-url = json.loads((root / "cline_mcp_settings.json").read_text())["mcpServers"][
+server = json.loads((root / "cline_mcp_settings.json").read_text())["mcpServers"][
     "farlook"
-]["url"]
+]
+url = server.get("transport", server)["url"]
 if url != "https://farlook.dev/v1/mcp":
     raise ValueError("Expected the public Farlook endpoint")
 headers = {

@@ -57,7 +57,7 @@ guest endpoint. The script lists the tools without calling either one.
 
 **How do I use Cline CLI?**
 
-Run `cline mcp add farlook https://farlook.dev/v1/mcp --transport http` and review the wizard. The extension and CLI may use different settings files.
+Run `cline mcp add farlook https://farlook.dev/v1/mcp --transport http` and review the wizard. The CLI stores the URL under `transport`. Use the configuration above for the extension.
 
 **Why does Cline reject the transport?**
 
