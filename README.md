@@ -27,6 +27,16 @@ under `mcpServers` in `cline_mcp_settings.json`. Keep any existing entries.
 
 Save the file. Leave `autoApprove` empty so you can review each query or URL before sending it.
 
+## Farlook Data
+
+For workspace access, set `url` to `https://farlook.dev/v1/mcp/oauth` and
+select the matching permission during sign-in (`social` for Social). Leave
+`autoApprove` empty. Guest mode excludes Data. Discover `data_categories`,
+`data_platforms` and `data_methods`. Inspect `data_platform` with `platform`
+and `data_method` with `id` such as `twitter.search`. These reads are free.
+Check availability and price before `data_call` with `id` and `params`.
+Each page can spend credits.
+
 ## Try it
 
 ```text
